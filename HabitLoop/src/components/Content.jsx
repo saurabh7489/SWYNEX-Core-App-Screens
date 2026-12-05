@@ -2,6 +2,14 @@ import React from 'react'
 
 function Content() {
   return (
+
+    <div>
+<div className='flex font-bold justify-between m-4 text-lg'>
+<div> <h1 className=''>HabitLoop</h1></div>
+<div className='cursor-pointer'>noti</div>
+
+    </div>
+
     <div className='m-4 mt-10'>
         <h1 className='font-bold text-2xl'>Good Morning,Sarah!</h1>
         <span className='font-light text-sm'>Make today a little better.</span>
@@ -42,6 +50,7 @@ function Content() {
             </div>
         </div>
         
+    </div>
     </div>
   )
 }
