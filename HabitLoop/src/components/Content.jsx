@@ -45,7 +45,7 @@ function Content() {
 </div>
 
         <div>
-            <div className=' fixed bottom-25 right-6 bg-violet-300 h-15 w-15 rounded-[50px] flex justify-center items-center'>
+            <div className=' fixed bottom-25 right-6 bg-violet-300 hover:bg-violet-400 h-15 w-15 rounded-[50px] flex justify-center items-center'>
                 <h1 className='text-black font-bold cursor-pointer'>Add</h1>
             </div>
         </div>
