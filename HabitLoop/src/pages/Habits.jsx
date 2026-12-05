@@ -16,7 +16,7 @@ function Habits() {
       <div className='flex justify-center items-center rounded-4xl p-5 pl-10 pr-10 bg-violet-100 mr-2 hover:bg-violet-300'> <h1 className='font-bold text-black'>Active</h1></div>
 
 
-      <div className='flex justify-center items-center rounded-4xl p-5 pl-10 pr-10 bg-violet-100 mr-2 hover:bg-violet-300'> <h1 className='font-bold text-black'>Completed</h1></div>
+      <div className='justify-center items-center rounded-4xl p-5 pl-10 pr-10 bg-violet-100 mr-2 hover:bg-violet-300'> <h1 className='font-bold text-black'>Completed</h1></div>
         </div>
 
 

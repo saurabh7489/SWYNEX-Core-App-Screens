@@ -6,6 +6,7 @@ import Content from './components/Content'
 
 import Habits from './pages/Habits'
 import Progress from './pages/Progress'
+import Profile from "./pages/Profile";
 
 
 function App() {
@@ -17,6 +18,7 @@ function App() {
         <Route path="/" element={<Content />} />
         <Route path="/Habits" element={<Habits />} />
         <Route path="/Progress" element={<Progress />} />
+         <Route path="/Profile" element={<Profile />} />
       </Routes>
     </BrowserRouter>
   )
