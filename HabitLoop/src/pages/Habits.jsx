@@ -42,7 +42,7 @@ function Habits() {
           </div>
         </div>
 
-<div className='text-black justify-center items-center rounded-2xl mb-20 flex p-5 pl-10 pr-10 bg-violet-200 hover:bg-violet-400'>
+<div className='text-black justify-center items-center rounded-2xl mb-25 flex p-5 pl-10 pr-10 bg-violet-200 hover:bg-violet-400'>
   <div>
     <h1 className='font-bold'>Add Habit</h1>
   </div>

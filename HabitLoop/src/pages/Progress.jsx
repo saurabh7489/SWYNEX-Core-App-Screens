@@ -2,7 +2,7 @@ import React from 'react'
 
 function Progress() {
   return (
-    <div className='m-4'>
+    <div className='m-4 '>
 
       <div className=''>
         <h1 className='text-white font-bold text-2xl'>Your Progress </h1>
@@ -37,7 +37,7 @@ function Progress() {
 
         </div>
 
-        <div className='mb-20 mt-1 rounded-2xl p-5  bg-violet-200'>
+        <div className='mb-20 mt-1 mb-25 rounded-2xl p-5  bg-violet-200'>
           <div>
             <span className='text-black'>Most Consistant Habit</span>
             <h1 className='font-bold text-black flex justify-between'>Reading <span>92%</span></h1>
