@@ -11,12 +11,12 @@ function Progress() {
 
         <div className=' text-black flex justify-center items-center mt-10 '>
 
-          <div className='p-6 pl-18 pr-18 mr-4 rounded-2xl bg-amber-50'>
+          <div className='p-6 pl-15 pr-15 mr-4 rounded-2xl bg-amber-50'>
             <h1 className='font-bold text-7xl'>7</h1>
             <span className='text-xl'><h1>current <h1>Streak</h1></h1></span>
             </div>
 
-            <div className='p-6 pl-18 pr-18  rounded-2xl bg-amber-50'>
+            <div className='p-6 pl-15 pr-15  rounded-2xl bg-amber-50'>
             <h1 className='font-bold text-7xl'>14</h1>
             <span className='text-xl'><h1>Longest <h1>Streak</h1></h1></span>
             </div>
@@ -24,14 +24,14 @@ function Progress() {
         </div>
 
         <div className='mt-10'>
-      <div className='rounded-2xl h-[200px] w-[450px] bg-zinc-200 '>
+      <div className='rounded-2xl h-[200px] w-[400px] bg-zinc-200 '>
         <h1 className='text-black font-bold p-2 pl-4 '>Weekly Progress</h1>
       </div>
 
         </div>
 
         <div className='mt-3'>
-      <div className='rounded-2xl h-[200px] w-[450px] bg-zinc-200 '>
+      <div className='rounded-2xl h-[200px] w-[400px] bg-zinc-200 '>
         <h1 className='text-black font-bold p-2 pl-4 '>Monthly Activity</h1>
       </div>
 
