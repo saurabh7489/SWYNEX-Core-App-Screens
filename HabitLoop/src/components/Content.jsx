@@ -30,7 +30,7 @@ function Content() {
             <div className='p-4 '>
         <h1 className='font-bold'>Today's Progress</h1>
         <h1>3 of 5 habits</h1>
-        <progress min-0 max-100></progress></div>
+       </div>
         </div>
 
 
