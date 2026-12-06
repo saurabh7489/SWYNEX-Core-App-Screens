@@ -5,7 +5,7 @@ function Navbar() {
   return (
      <div className='relative text-black font-bold'>
       
-<div className='fixed bottom-3  flex gap-17 p-4  mr-6  m-4 mb-0 rounded-2xl bg-zinc-300 '>
+<div className='fixed bottom-6  flex gap-16 p-4  mr-6  m-4 mb-0 rounded-2xl bg-zinc-300 '>
   
 <div>
   <h1 className='cursor-pointer'><Link to='/'>Home</Link> </h1>

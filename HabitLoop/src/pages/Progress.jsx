@@ -24,14 +24,14 @@ function Progress() {
         </div>
 
         <div className='mt-10'>
-      <div className='rounded-2xl h-[200px] w-[400px] bg-zinc-200 '>
+      <div className='rounded-2xl h-[200px] w-[430px] bg-zinc-200 '>
         <h1 className='text-black font-bold p-2 pl-4 '>Weekly Progress</h1>
       </div>
 
         </div>
 
         <div className='mt-3'>
-      <div className='rounded-2xl h-[200px] w-[400px] bg-zinc-200 '>
+      <div className='rounded-2xl h-[200px] w-[430px] bg-zinc-200 '>
         <h1 className='text-black font-bold p-2 pl-4 '>Monthly Activity</h1>
       </div>
 
