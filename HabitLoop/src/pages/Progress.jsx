@@ -4,12 +4,12 @@ function Progress() {
   return (
     <div className='m-4 '>
 
-      <div className=''>
+      <div className=' fixed top-4'>
         <h1 className='text-white font-bold text-2xl'>Your Progress </h1>
         <span className='font-light '>Keep going,you're doing great!</span>
         </div>
 
-        <div className=' text-black flex justify-center items-center mt-10 '>
+        <div className=' text-black flex justify-center items-center mt-30 '>
 
           <div className='p-6 pl-15 pr-15 mr-4 rounded-2xl bg-amber-50'>
             <h1 className='font-bold text-7xl'>7</h1>
@@ -37,7 +37,7 @@ function Progress() {
 
         </div>
 
-        <div className='mb-20 mt-1 mb-25 rounded-2xl p-5  bg-violet-200'>
+        <div className=' mt-15 mb-22 rounded-2xl p-5  bg-violet-200'>
           <div>
             <span className='text-black'>Most Consistant Habit</span>
             <h1 className='font-bold text-black flex justify-between'>Reading <span>92%</span></h1>

@@ -5,7 +5,7 @@ function Profile() {
     <div className='m-4'>
         <div className='w-[93vw] h-60 flex flex-col justify-center items-center'>
 
-            <div className='h-40 w-40 bg-violet-100 rounded-full'>
+            <div className='h-40 w-40 bg-violet-100 rounded-full flex justify-center items-center text-black font-bold'>
                 <span>profile</span>
 
             </div>
